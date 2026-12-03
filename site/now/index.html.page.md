@@ -4,31 +4,24 @@ last updated: 2026-09-02
 
 ## i'm programming
 
-- this website, and [schingle](https://github.com/petelliott/schingle) the
-  webframework/static-site-generator that powers it.
-- dabbling in [pbasic](https://github.com/petelliott/pbasic) again, trying to
-  clean it up for a blog post.
+- some kind of web-based once-a-day rss reader.
+- my linearly-typed programming language.
 
 ## i'm sportsing
 
-- i've been running ~20km/week (which is a lot for me). i'm hoping to set a good
-  5k PR this year.
-- i've been doing a lot of camping and hiking in july and august while i can.
-- after an injury in june, i'm back rollerblading. it's been raining a lot this
-  year so i haven't been out too much.
-- i hiked [mt temple](https://en.wikipedia.org/wiki/Mount_Temple_(Alberta)) on
-  august 20th. it was pretty cool. first 3000m mountain summit for me!
+it's winter so i'm just kind of chugging along waiting for the outdoor rink to open.
 
 ## i'm reading
 
-- [Ancient Wisdom, Modern World: Ethics for the new Millennium ](https://en.wikipedia.org/wiki/Ancient_Wisdom,_Modern_World)
-- [category theory for the sciences](https://mitpress.mit.edu/9780262028134/category-theory-for-the-sciences/), with my mom.
+- [The Noonday Demon](https://en.wikipedia.org/wiki/The_Noonday_Demon), by Andrew Aolomon
 
 ## i'm listenting to
 
-- lorde's [pure heroine](https://en.wikipedia.org/wiki/Pure_Heroine)
-- a bunch of 80's and 90's synthpop (i want to make a VHS videomixtape-MTV-thing)
+- [Hissing Fauna, Are You the Destroyer?](https://en.wikipedia.org/wiki/Hissing_Fauna,_Are_You_the_Destroyer%3F), by [of Montreal](https://en.wikipedia.org/wiki/Of_Montreal)
+- [Cherry Peel](https://en.wikipedia.org/wiki/Cherry_Peel), also by of Montreal.
+- christmas music!
 
-## what else?
+## i'm crafting
 
-- i bought a CRT television (more on that later)
+- i've been making a few stamps, and i bought linocut supplies that i haven't used much.
+- i'm making a paper longship for a viking-themed d&d campaign i'm in.
