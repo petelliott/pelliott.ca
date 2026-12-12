@@ -13,7 +13,7 @@ it's winter so i'm just kind of chugging along waiting for the outdoor rink to o
 
 ## i'm reading
 
-- [The Noonday Demon](https://en.wikipedia.org/wiki/The_Noonday_Demon), by Andrew Aolomon
+- [The Noonday Demon](https://en.wikipedia.org/wiki/The_Noonday_Demon), by Andrew Solomon
 
 ## i'm listenting to
 
