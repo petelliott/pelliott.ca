@@ -1,6 +1,6 @@
 ((title . "now"))
 
-last updated: 2026-09-02
+last updated: 2026-12-03
 
 ## i'm programming
 
